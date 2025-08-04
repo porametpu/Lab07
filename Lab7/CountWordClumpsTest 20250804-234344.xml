@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><testrun name="CountWordClumpsTest" project="CountWordClumps" tests="1" started="1" failures="0" errors="0" ignored="0">
+  <testsuite name="sqa.test.CountWordClumpsTest" time="0.001" displayname="CountWordClumpsTest" uniqueid="[engine:junit-vintage]/[runner:sqa.test.CountWordClumpsTest]">
+    <testcase name="testCountClumps" classname="sqa.test.CountWordClumpsTest" time="0.001" displayname="testCountClumps" uniqueid="[engine:junit-vintage]/[runner:sqa.test.CountWordClumpsTest]/[test:testCountClumps(sqa.test.CountWordClumpsTest)]"/>
+  </testsuite>
+</testrun>
