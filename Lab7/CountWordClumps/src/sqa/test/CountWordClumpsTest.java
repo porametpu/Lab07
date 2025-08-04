@@ -1,5 +1,5 @@
 package sqa.test;
-
+// Poramet Puttongsri 663380606-7
 import org.junit.Test;
 import static org.junit.Assert.*;
 
